@@ -1,0 +1,21 @@
+app.py is going to be the brain of overall project 
+we will control the app here .. 
+here we will use flask here 
+
+venv setup .. seperate env for all packages so all projects will use that
+it is isolated block for project 
+
+requirements :
+pip install flask - to craete web application
+ openai - to integrate ai
+ pypdf2 - to read the uploaded resume
+ sqlalchemy - database handling
+ pymysql - to connect with TIDB
+ pythondocx - to read the doc file
+
+ step1 :setup 
+ step2: database connection setup
+ step3:
+ step4:
+step5:
+step6:
